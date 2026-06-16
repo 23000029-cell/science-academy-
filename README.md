@@ -1,1 +1,1 @@
-# science-academy-
+# science-academy
